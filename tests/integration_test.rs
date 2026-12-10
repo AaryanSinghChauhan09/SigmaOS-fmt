@@ -71,6 +71,40 @@ fn split_mode_keeps_adjacent_input_lines_separate() {
 }
 
 #[test]
+fn crown_mode_keeps_the_two_line_indent() {
+    // Arrange
+    let input = b"  alpha beta gamma delta\n  epsilon zeta eta theta\n";
+    let opts = Opts {
+        max_width: 12,
+        crown: true,
+        ..Opts::default()
+    };
+
+    // Act / Assert
+    assert_eq!(
+        format(input, opts),
+        "  alpha\n  beta\n  gamma\n  delta\n  epsilon\n  zeta\n  eta theta\n"
+    );
+}
+
+#[test]
+fn tagged_mode_uses_a_secondary_indent_after_the_first_line() {
+    // Arrange
+    let input = b"  alpha beta gamma delta\n  epsilon zeta eta theta\n";
+    let opts = Opts {
+        max_width: 12,
+        tagged: true,
+        ..Opts::default()
+    };
+
+    // Act / Assert
+    assert_eq!(
+        format(input, opts),
+        "  alpha\nbeta gamma\ndelta\n  epsilon\nzeta eta\ntheta\n"
+    );
+}
+
+#[test]
 fn prefix_mode_leaves_nonmatching_lines_untouched() {
     // Arrange
     let input = b"> alpha beta gamma delta epsilon\nplain line remains unchanged\n";

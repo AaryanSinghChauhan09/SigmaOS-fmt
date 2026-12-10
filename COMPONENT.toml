@@ -16,5 +16,5 @@ depends_on = []
 
 [maturity]
 status = "In Progress"
-test_evidence = "Formatter and CLI integration tests cover wrapping, spacing, paragraph boundaries, and invalid widths; CI gates run on main"
-next_milestone = "Expand edge-case coverage for indentation modes, prefixes, long tokens, and repeated library calls"
+test_evidence = "Twelve formatter and CLI integration tests cover wrapping, paragraph boundaries, spacing, crown/tagged indentation, prefixes, long tokens, repeated calls, and invalid widths; CI gates run on main"
+next_milestone = "Evaluate optional Unicode display-column width while preserving the documented byte-width contract"
