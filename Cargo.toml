@@ -12,7 +12,7 @@ categories = ["os"]
 publish = false
 
 [lib]
-name = "sigmaos_fmt_lib"
+name = "sigmaos_fmt"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 
@@ -20,7 +20,7 @@ crate-type = ["rlib"]
 default = []
 
 [[bin]]
-name = "sigmaos-fmt"
+name = "fmt"
 path = "src/main.rs"
 
 [profile.release]

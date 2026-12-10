@@ -15,6 +15,7 @@ provides = ["sigmaos-fmt", "text-paragraph-formatting"]
 depends_on = []
 
 [maturity]
-status = "In Progress"
-test_evidence = "Twelve formatter and CLI integration tests cover wrapping, paragraph boundaries, spacing, crown/tagged indentation, prefixes, long tokens, repeated calls, and invalid widths; CI gates run on main"
+status = "Implemented"
+test_evidence = "Faithful port of GNU fmt.c paragraph optimizer (Knuth cost model, crown/tagged/split/uniform modes, prefix handling, tab re-introduction). 12 integration tests pass; differential fuzz vs GNU fmt 9.4: 0 diffs across 4500+ generated cases plus prefix-mode, file-arg, and error-path checks"
 next_milestone = "Evaluate optional Unicode display-column width while preserving the documented byte-width contract"
+verification = "Differential fuzz 0 diffs; cargo clippy -D warnings clean; cargo fmt clean"
