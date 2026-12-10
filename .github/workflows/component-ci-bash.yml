@@ -23,22 +23,10 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
       - name: bash -n
-        run: |
-          set -e
-          for f in sigmaos-*; do
-            [ -f "$f" ] && bash -n "$f"
-          done
+        run: bash -n tools-sigmaos.sh
 
       - name: Smoke (--help)
-        run: |
-          set -e
-          for f in sigmaos-*; do
-            [ -f "$f" ] && [ -x "$f" ] && ./"$f" --help >/dev/null 2>&1 || true
-          done
+        run: ./tools-sigmaos.sh --help >/dev/null
 
       - name: shellcheck
-        run: |
-          set -e
-          for f in sigmaos-*; do
-            [ -f "$f" ] && shellcheck -S warning "$f"
-          done
+        run: shellcheck -S warning tools-sigmaos.sh
