@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS component: SigmaOS-fmt"
+description = "Reflow plain-text paragraphs with configurable width and indentation modes"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-fmt"
 license = "GPL-3.0-or-later"
 keywords = ["sigmaos", "os", "systems"]
@@ -16,15 +16,12 @@ name = "sigmaos_fmt_lib"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 
-[dependencies]
-thiserror = "1.0"
-log = "0.4"
-
-[dev-dependencies]
-pretty_assertions = "1.4"
-
 [features]
 default = []
+
+[[bin]]
+name = "sigmaos-fmt"
+path = "src/main.rs"
 
 [profile.release]
 opt-level = 3

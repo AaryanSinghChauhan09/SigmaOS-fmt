@@ -1,17 +1,20 @@
 [component]
 name = "SigmaOS-fmt"
-tier = 2
-stability = "scaffold"
+version = "0.1.0"
+category = "system"
+kind = "text_formatter"
 language = "rust"
+description = "Reflows plain-text paragraphs with configurable width, indentation modes, and prefix filtering"
+repo = "https://github.com/AaryanSinghChauhan09/SigmaOS-fmt"
+branch = "main"
 license = "GPL-3.0-or-later"
-description = "SigmaOS SigmaOS-fmt component"
-upstream = []
+visibility = "public"
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-fmt", "text-paragraph-formatting"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "In Progress"
+test_evidence = "Formatter and CLI integration tests cover wrapping, spacing, paragraph boundaries, and invalid widths; CI gates run on main"
+next_milestone = "Expand edge-case coverage for indentation modes, prefixes, long tokens, and repeated library calls"

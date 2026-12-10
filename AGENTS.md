@@ -1,0 +1,13 @@
+# SigmaOS-fmt development rules
+
+- Keep the component identity SigmaOS-native and GPL-3.0-or-later.
+- Preserve `#![forbid(unsafe_code)]`; do not add hardcoded secrets.
+- Keep formatting policy in the library and argument/file handling in the CLI.
+- Add deterministic tests for observable formatting and CLI behavior.
+- Run `cargo fmt --check`, `cargo build`, `cargo test`, and
+  `cargo clippy -- -D warnings` before publishing.
+- Keep `COMPONENT.toml`, README, Wiki, and `tools-sigmaos.sh` in sync.
+- Use one `main` branch. Create a feature branch only when the change needs
+  tests before integration; merge it after the checks pass.
+- Keep user data read-only and report file errors without silently skipping
+  inputs.

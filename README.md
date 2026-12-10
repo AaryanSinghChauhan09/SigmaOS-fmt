@@ -1,30 +1,58 @@
 # SigmaOS-fmt
 
-SigmaOS SigmaOS-fmt component
+SigmaOS-fmt reflows plain-text paragraphs while preserving words, paragraph
+breaks, indentation, and optional line prefixes. It is provided as both a Rust
+library and the `sigmaos-fmt` command-line tool.
 
-- **Category:** System Services
-- **Engine:** fmt
-- **Tier:** 2
-- **Language:** Rust
-- **Provides:** component
-
-Part of the [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS)
-multi-repository component ecosystem.
-
-## Build & Test
+## Usage
 
 ```sh
-cargo build
-cargo test
+sigmaos-fmt -w 72 document.txt
+cat document.txt | sigmaos-fmt -u
+sigmaos-fmt --prefix='> ' notes.txt
 ```
 
-## Contract
+With no file arguments, the command reads standard input. Use `-` to read
+standard input alongside file arguments. Each file is formatted independently.
 
-This component declares its interface in `COMPONENT.toml`:
+Supported options:
 
-- `provides` — capabilities other components may depend on
-- `depends_on` — component names this component requires
+- `-w`, `--width`: maximum line width (default 75; accepted range 1–5000).
+- `-g`, `--goal`: preferred width; defaults the maximum to goal plus ten unless
+  `-w` is also supplied.
+- `-c`, `--crown`: preserve the first line's indentation pattern.
+- `-t`, `--tagged`: preserve a distinct first-line indentation.
+- `-s`, `--split-only`: treat each input line as its own paragraph.
+- `-u`, `--uniform-spacing`: normalize runs of inter-word spaces.
+- `-p`, `--prefix`: reflow only paragraphs with the given prefix.
+- `-h`, `--help` and `--version`.
+
+Line width is measured in bytes. Tabs expand to eight-column stops. Unbroken
+words are retained and may exceed the selected line width.
+
+## Development
+
+The crate forbids unsafe Rust and uses GPL-3.0-or-later. Run the formatter,
+build, test, and Clippy checks before publishing changes:
+
+```sh
+cargo fmt --check
+cargo build
+cargo test
+cargo clippy -- -D warnings
+```
+
+## Component contract
+
+`COMPONENT.toml` declares the component boundary and maturity evidence.
+`tools-sigmaos.sh` connects the repository to SigmaOS command tooling. Component
+documentation and the development roadmap live in the [GitHub Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS-fmt/wiki).
+
+## See Also
+
+- [SigmaOS component registry](https://github.com/AaryanSinghChauhan09/SigmaOS-meta/blob/main/COMPONENTS.toml)
+- [SigmaOS development and integration repository](https://github.com/AaryanSinghChauhan09/SigmaOS)
 
 ## License
 
-GPL-3.0-or-later — see [LICENSE](LICENSE).
+GPL-3.0-or-later. See [LICENSE](LICENSE).
