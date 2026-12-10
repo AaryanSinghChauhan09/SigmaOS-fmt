@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-fmt
 - **Description:** Reflows plain-text paragraphs with configurable width, indentation modes, and prefix filtering
-- **Implementation:** Rust crate — 2 source file(s), ~787 LOC
-- **Language:** rust · **Maturity:** In Progress
+- **Implementation:** Rust crate — 2 source file(s), ~865 LOC
+- **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** test: cover formatter indentation modes (2026-12-10)
+- **Last commit:** feat: complete fmt CLI and verification evidence (2026-12-10)
 - **Working tree:** clean
 
 ## Connection status
@@ -25,7 +25,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## AI agent rules for future development
 
-Inspired by: SigmaOS fleet conventions (distro-grade engineering discipline)
+SigmaOS engineering baseline: SigmaOS engineering conventions.
+
 Fleet-wide rules (apply to every change in this repo):
 
 - SigmaOS-native code and docs only — no upstream project references;
