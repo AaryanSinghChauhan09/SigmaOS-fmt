@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~787 LOC
 - **Language:** rust · **Maturity:** In Progress
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** fix: validate formatter interconnect in CI (2026-12-10)
+- **Last commit:** test: cover formatter indentation modes (2026-12-10)
 - **Working tree:** clean
 
 ## Connection status
