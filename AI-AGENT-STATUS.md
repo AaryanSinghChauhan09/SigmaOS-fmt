@@ -10,8 +10,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Description:** Reflows plain-text paragraphs with configurable width, indentation modes, and prefix filtering
 - **Implementation:** Rust crate — 2 source file(s), ~865 LOC
 - **Language:** rust · **Maturity:** Implemented
-- **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** feat: complete fmt CLI and verification evidence (2026-12-10)
+- **Tests:** `tests/` present · **CI workflows:** 3
+- **Last commit:** docs: add current working and connection status (2026-12-14)
 - **Working tree:** clean
 
 ## Connection status
