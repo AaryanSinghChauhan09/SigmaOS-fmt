@@ -11,11 +11,9 @@ fn fmt(args: &[&str], input: &str) -> (String, String, i32) {
         .unwrap();
     let mut c = o;
     use std::io::Write;
-    c.stdin
-        .as_mut()
-        .unwrap()
-        .write_all(input.as_bytes())
-        .unwrap();
+    // The child may exit before reading stdin (e.g. argument errors),
+    // so a broken pipe here is expected and not a test failure.
+    let _ = c.stdin.as_mut().unwrap().write_all(input.as_bytes());
     let out = c.wait_with_output().unwrap();
     (
         String::from_utf8_lossy(&out.stdout).to_string(),
