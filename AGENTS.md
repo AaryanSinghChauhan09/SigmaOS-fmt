@@ -11,3 +11,7 @@
   tests before integration; merge it after the checks pass.
 - Keep user data read-only and report file errors without silently skipping
   inputs.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-fmt-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
