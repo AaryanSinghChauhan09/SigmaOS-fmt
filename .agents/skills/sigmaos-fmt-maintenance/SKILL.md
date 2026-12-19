@@ -1,6 +1,6 @@
 ---
 name: sigmaos-fmt-maintenance
-description: Maintain SigmaOS-fmt (text_formatter): Reflows plain-text paragraphs with configurable width, indentation modes, and prefix filtering
+description: "Maintain SigmaOS-fmt (text_formatter): Reflows plain-text paragraphs with configurable width, indentation modes, and prefix filtering"
 ---
 
 # SigmaOS-fmt Maintenance & Parity Skill
