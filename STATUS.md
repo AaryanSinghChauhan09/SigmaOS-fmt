@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  sigmaos-fmt  text-paragraph-formatting
+- Provides:  `sigmaos-fmt`, `text-paragraph-formatting`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
