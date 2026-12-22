@@ -6,7 +6,7 @@ Reflows plain-text paragraphs with configurable width, indentation modes, and pr
 
 SigmaOS-fmt is a SigmaOS component. **Language:** rust · **Kind:** text_formatter · **Category:** system
 
-**Provides:** `sigmaos-fmt` `text-paragraph-formatting`
+**Provides:** `sigmaos-fmt`, `text-paragraph-formatting`
 
 **Depends on:** (none)
 
