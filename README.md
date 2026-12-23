@@ -48,6 +48,12 @@ cargo clippy -- -D warnings
 `tools-sigmaos.sh` connects the repository to SigmaOS command tooling. Component
 documentation and the development roadmap live in the [GitHub Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS-fmt/wiki).
 
+## What's next
+
+- Declared next milestone: Evaluate optional Unicode display-column width while preserving the documented byte-width contract
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS component registry](https://github.com/AaryanSinghChauhan09/SigmaOS-meta/blob/main/COMPONENTS.toml)
