@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-fmt"
 version = "0.1.0"
-category = "system"
+category = "Core Utilities"
 kind = "text_formatter"
 language = "rust"
 description = "Reflows plain-text paragraphs with configurable width, indentation modes, and prefix filtering"
