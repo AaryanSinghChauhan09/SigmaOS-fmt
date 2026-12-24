@@ -36,7 +36,7 @@ GPL-3.0-or-later, SigmaOS identity, no upstream references, fail-fast, secure de
 
 - **Declared maturity:** `Implemented`
 - **Next milestone:** Evaluate optional Unicode display-column width while preserving the documented byte-width contract
-- **Test evidence:** SigmaOS-native `fmt` paragraph optimizer (Knuth cost model, crown/tagged/split/uniform modes, prefix handling, tab re-introduction). 12 integration tests pass; differential fuzz: 0 diffs across 4500+ generated cases plus prefix-mode, file-arg, and error-path checks
+- **Test evidence:** Faithful port of GNU fmt.c paragraph optimizer (Knuth cost model, crown/tagged/split/uniform modes, prefix handling, tab re-introduction). 12 integration tests pass; differential fuzz vs GNU fmt 9.4: 0 diffs across 4500+ generated cases plus prefix-mode, file-arg, and error-path checks
 - Declared next milestone: Evaluate optional Unicode display-column width while preserving the documented byte-width contract
 - Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
