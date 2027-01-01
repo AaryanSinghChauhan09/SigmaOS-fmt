@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Reflows plain-text paragraphs with configurable width
- Reflows plain-text paragraphs with configurable width
+ SigmaOS component: Reflows plain-text paragraphs with configurable width
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
