@@ -74,7 +74,7 @@ documentation and the development roadmap live in the [GitHub Wiki](https://gith
 
 ## License
 
-GPL-3.0-or-later. See [LICENSE](LICENSE).
+GPL-3.0-or-later. See [LICENSE](../LICENSE).
 
 ## Links
 
