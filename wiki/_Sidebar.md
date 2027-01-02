@@ -1,6 +1,7 @@
 ## SigmaOS-fmt
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-fmt — Development Plan
 - [fmt_Wiki](fmt_Wiki.md) — SigmaOS-fmt Component Wiki
 
 ## Fleet
